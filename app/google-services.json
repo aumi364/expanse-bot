@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18049028372",
+    "project_id": "gzhackathon",
+    "storage_bucket": "gzhackathon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18049028372:android:772e6db94ea54809f9f201",
+        "android_client_info": {
+          "package_name": "com.example.gz_hackathon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCKnowQZNO0BgH_v-2wWtfIlJbeaJzXFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

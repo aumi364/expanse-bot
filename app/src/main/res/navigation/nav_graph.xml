@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.gz_hackathon.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_createGroup"
+            app:destination="@id/createGroupFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_detailFragment"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.gz_hackathon.ui.group_details.DetailFragment"
+        android:label="Detail" >
+        <argument
+            android:name="group"
+            app:argType="com.example.gz_hackathon.data.model.Group" />
+
+        <action
+            android:id="@+id/action_detailFragment_to_addExpenseFragment"
+            app:destination="@id/addExpenseFragment" />
+
+        <action
+            android:id="@+id/actionDetailFragmentToUploadImageFragment"
+            app:destination="@id/uploadImageFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createGroupFragment"
+        android:name="com.example.gz_hackathon.ui.create_group.CreateGroupFragment"
+        android:label="Detail" />
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.example.gz_hackathon.ui.add_expense.AddExpenseFragment"
+        android:label="Add Expense">
+        <argument
+            android:name="group"
+            app:argType="com.example.gz_hackathon.data.model.Group" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/uploadImageFragment"
+        android:name="com.example.gz_hackathon.ui.add_expense.UploadImageFragment"
+        android:label="Add Expense">
+        <argument
+            android:name="group"
+            app:argType="com.example.gz_hackathon.data.model.Group" />
+    </fragment>
+
+</navigation>
